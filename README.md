@@ -18,6 +18,23 @@ npm run preview
 
 La cartella `dist` contiene il sito statico distribuibile. Per il funzionamento non servono un server applicativo, credenziali o richieste alle API esterne da parte dei visitatori.
 
+## GitHub Pages
+
+Il workflow `.github/workflows/pages.yml` verifica i dati, compila il sito e controlla nel browser la build sotto `/SingIndexIta/`. Pubblica quindi `dist` su GitHub Pages a ogni push su `main`, oppure con avvio manuale da Actions.
+
+Nel repository selezionare **Settings → Pages → Build and deployment → Source → GitHub Actions**. Dopo il primo deploy riuscito, l’indirizzo previsto è [rkomi98.github.io/SingIndexIta/](https://rkomi98.github.io/SingIndexIta/).
+
+Per provare localmente la stessa build impiegata nel deploy, eseguire i comandi seguenti.
+
+```sh
+npm run build:pages
+npm run preview:pages
+```
+
+Aprire [localhost:4173/SingIndexIta/](http://localhost:4173/SingIndexIta/). Il test dedicato si esegue con `npm run test:pages` e richiede Chromium installato per Playwright. Il workflow lo installa automaticamente.
+
+La build ordinaria `npm run build` mantiene il percorso `/`. La build Pages imposta esplicitamente `/SingIndexIta/`, usato anche per richieste JSON, download CSV e copie dei dati originali. Se si cambia nome al repository o si configura un dominio personalizzato, aggiornare i comandi `build:pages` e `preview:pages` e il test dedicato.
+
 ## Funzioni
 
 - Otto grafici con tooltip e navigazione tramite frecce della tastiera.
