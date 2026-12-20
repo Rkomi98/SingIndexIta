@@ -1,0 +1,688 @@
+{
+  "collectedAt": "2026-12-20",
+  "generatedAt": "2026-12-20T20:09:28.535891+00:00",
+  "metrics": [
+    {
+      "id": "adozione",
+      "title": "Imprese che utilizzano AI",
+      "category": "Adozione",
+      "unit": "%",
+      "decimals": 1,
+      "frequency": "Annuale",
+      "question": "Quanto è entrata l’AI nelle imprese italiane?",
+      "description": "Quota di imprese con almeno 10 addetti che utilizzano almeno una delle tecnologie AI rilevate. Confronto con l’Unione europea a 27 Paesi.",
+      "caveat": "Il perimetro esclude diversi settori e le imprese sotto i 10 addetti. La definizione delle tecnologie rilevate evolve. Il 2022 manca nella serie e viene mostrato come intervallo senza osservazioni. La serie armonizzata scaricata arriva al 2025.",
+      "sources": [
+        {
+          "label": "Eurostat · isoc_eb_ai",
+          "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ai?geo=IT&geo=EU27_2020&indic_is=E_AI_TANY&size_emp=GE10&unit=PC_ENT&nace_r2=C10-S951_X_K",
+          "snapshot": "/data/raw/adoption.json"
+        }
+      ],
+      "series": [
+        {
+          "name": "Italia",
+          "points": [
+            {
+              "period": "2021",
+              "value": 6.17
+            },
+            {
+              "period": "2023",
+              "value": 5.05
+            },
+            {
+              "period": "2024",
+              "value": 8.2
+            },
+            {
+              "period": "2025",
+              "value": 16.4
+            }
+          ]
+        },
+        {
+          "name": "UE 27",
+          "points": [
+            {
+              "period": "2021",
+              "value": 7.65
+            },
+            {
+              "period": "2023",
+              "value": 8.06
+            },
+            {
+              "period": "2024",
+              "value": 13.48
+            },
+            {
+              "period": "2025",
+              "value": 19.95
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mercato",
+      "title": "Il mercato italiano dell’AI",
+      "category": "Adozione",
+      "unit": "mln €",
+      "decimals": 0,
+      "frequency": "Annuale",
+      "question": "Quanto si investe in soluzioni di intelligenza artificiale?",
+      "description": "Valore del mercato italiano dell’Artificial Intelligence stimato dall’Osservatorio Artificial Intelligence del Politecnico di Milano. Valori a prezzi correnti.",
+      "caveat": "Stime di mercato trascritte dai comunicati annuali. Il perimetro include l’export dei fornitori italiani. Gli importi sono nominali e non misurano il rendimento degli investimenti. Sono riportati solo gli anni verificati.",
+      "sources": [
+        {
+          "label": "Politecnico di Milano · Mercato 2019",
+          "url": "https://www.osservatori.net/comunicato/artificial-intelligence/mercato-artificial-intelligence-italia/"
+        },
+        {
+          "label": "Politecnico di Milano · Mercato 2021",
+          "url": "https://www.osservatori.net/comunicato/artificial-intelligence/artificial-intelligence-italia-mercato-progetti-2020/"
+        },
+        {
+          "label": "Politecnico di Milano · Mercato 2022",
+          "url": "https://www.osservatori.net/comunicato/artificial-intelligence/intelligenza-artificiale-crescita-chatgpt/"
+        },
+        {
+          "label": "Politecnico di Milano · Mercato 2023",
+          "url": "https://blog.osservatori.net/hubfs/comunicatia5/Report%202024/Report%20Artificial%20Intelligence%202024.pdf"
+        },
+        {
+          "label": "Politecnico di Milano · Mercato 2024",
+          "url": "https://www.osservatori.net/comunicato/artificial-intelligence/intelligenza-artificiale-italia-2024/"
+        },
+        {
+          "label": "Politecnico di Milano · Mercato 2025",
+          "url": "https://www.osservatori.net/comunicato/artificial-intelligence/intelligenza-artificiale-italia/"
+        }
+      ],
+      "series": [
+        {
+          "name": "Italia",
+          "points": [
+            {
+              "period": "2019",
+              "value": 200,
+              "source": 0
+            },
+            {
+              "period": "2021",
+              "value": 380,
+              "source": 1
+            },
+            {
+              "period": "2022",
+              "value": 500,
+              "source": 2
+            },
+            {
+              "period": "2023",
+              "value": 760,
+              "source": 3
+            },
+            {
+              "period": "2024",
+              "value": 1200,
+              "source": 4
+            },
+            {
+              "period": "2025",
+              "value": 1800,
+              "source": 5
+            }
+          ]
+        }
+      ],
+      "collection": "Trascrizione da comunicati"
+    },
+    {
+      "id": "occupazione",
+      "title": "Occupati nei servizi informatici",
+      "category": "Lavoro",
+      "unit": "mila persone",
+      "decimals": 1,
+      "frequency": "Annuale",
+      "question": "Come cambia l’occupazione nel settore del software?",
+      "description": "Occupazione interna totale nelle attività di programmazione, consulenza informatica e servizi d’informazione. Conti nazionali, NACE Rev. 2 J62–J63.",
+      "caveat": "Comprende dipendenti e autonomi del settore. Non identifica gli sviluppatori impiegati in altri settori, né consente un’analisi per età. Fonte Eurostat al posto delle tavole INPS per disporre di una serie scaricabile omogenea.",
+      "sources": [
+        {
+          "label": "Eurostat · nama_10_a64_e",
+          "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=IT&nace_r2=J62_J63&unit=THS_PER&na_item=EMP_DC&sinceTimePeriod=2010",
+          "snapshot": "/data/raw/employment.json"
+        }
+      ],
+      "series": [
+        {
+          "name": "Italia",
+          "points": [
+            {
+              "period": "2010",
+              "value": 397.7
+            },
+            {
+              "period": "2011",
+              "value": 401.0
+            },
+            {
+              "period": "2012",
+              "value": 405.0
+            },
+            {
+              "period": "2013",
+              "value": 408.7
+            },
+            {
+              "period": "2014",
+              "value": 409.9
+            },
+            {
+              "period": "2015",
+              "value": 418.1
+            },
+            {
+              "period": "2016",
+              "value": 425.9
+            },
+            {
+              "period": "2017",
+              "value": 435.4
+            },
+            {
+              "period": "2018",
+              "value": 446.5
+            },
+            {
+              "period": "2019",
+              "value": 455.2
+            },
+            {
+              "period": "2020",
+              "value": 464.7
+            },
+            {
+              "period": "2021",
+              "value": 472.9
+            },
+            {
+              "period": "2022",
+              "value": 483.8
+            },
+            {
+              "period": "2023",
+              "value": 510.1
+            },
+            {
+              "period": "2024",
+              "value": 521.8
+            },
+            {
+              "period": "2025",
+              "value": 522.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "domanda",
+      "title": "Domanda di tecnici informatici",
+      "category": "Lavoro",
+      "unit": "entrate",
+      "decimals": 0,
+      "frequency": "Gennaio di ogni anno",
+      "question": "Le imprese cercano più o meno tecnici informatici?",
+      "description": "Entrate programmate a gennaio per tecnici informatici, telematici e delle telecomunicazioni, secondo il Sistema Informativo Excelsior.",
+      "caveat": "Confronto tra i soli mesi di gennaio, senza destagionalizzazione. Sono previsioni delle imprese, non assunzioni effettive. Serie breve. Il passaggio da CP2011 a CP2021 nel 2024 limita il confronto. Valori arrotondati alle decine.",
+      "sources": [
+        {
+          "label": "Excelsior · Gennaio 2023, p. 4",
+          "url": "https://excelsior.unioncamere.net/sites/default/files/comunicati/03012023_com-Excelsior_gennaio2023.pdf#page=4"
+        },
+        {
+          "label": "Excelsior · Gennaio 2024, p. 4",
+          "url": "https://excelsior.unioncamere.net/sites/default/files/documenti/050124_comunicato%20Excelsior_gen24.pdf#page=4"
+        },
+        {
+          "label": "Excelsior · Gennaio 2025, p. 5",
+          "url": "https://excelsior.unioncamere.net/sites/default/files/comunicati/10012025_com_Excelsior_gen25.pdf#page=5"
+        },
+        {
+          "label": "Excelsior · Gennaio 2026, p. 6",
+          "url": "https://excelsior.unioncamere.net/sites/default/files/comunicati/09012026_Excelsior_gennaio.pdf#page=6"
+        }
+      ],
+      "series": [
+        {
+          "name": "Italia",
+          "points": [
+            {
+              "period": "2023-01",
+              "value": 10940,
+              "source": 0
+            },
+            {
+              "period": "2024-01",
+              "value": 10710,
+              "source": 1,
+              "flag": "break"
+            },
+            {
+              "period": "2025-01",
+              "value": 8240,
+              "source": 2
+            },
+            {
+              "period": "2026-01",
+              "value": 7460,
+              "source": 3
+            }
+          ]
+        }
+      ],
+      "collection": "Trascrizione da bollettini",
+      "shortHistory": true
+    },
+    {
+      "id": "universita",
+      "title": "Immatricolati in informatica",
+      "category": "Formazione",
+      "unit": "studenti",
+      "decimals": 0,
+      "frequency": "Anno accademico",
+      "question": "Gli studenti continuano a scegliere informatica?",
+      "description": "Prime immatricolazioni nelle classi Scienze e tecnologie informatiche L-31 e precedente classe 26. Somma di uomini e donne per anno accademico.",
+      "caveat": "L’anno sull’asse indica l’inizio dell’anno accademico. Il dato non include ingegneria informatica e non conta tutti gli iscritti. Gli anni più recenti possono essere aggiornati dal MUR.",
+      "sources": [
+        {
+          "label": "MUR · Immatricolati per classe",
+          "url": "https://dati-ustat.mur.gov.it/dataset/14aeb712-4665-4311-9e90-3e13639e8f50/resource/9bb0cf6d-1d4e-47f3-8ae9-0c665617b158/download/17_immatricolatixclasse.csv",
+          "snapshot": "/data/raw/mur-classi.csv"
+        }
+      ],
+      "series": [
+        {
+          "name": "Italia",
+          "points": [
+            {
+              "period": "2010/2011",
+              "value": 4110
+            },
+            {
+              "period": "2011/2012",
+              "value": 4452
+            },
+            {
+              "period": "2012/2013",
+              "value": 4693
+            },
+            {
+              "period": "2013/2014",
+              "value": 5218
+            },
+            {
+              "period": "2014/2015",
+              "value": 5502
+            },
+            {
+              "period": "2015/2016",
+              "value": 6079
+            },
+            {
+              "period": "2016/2017",
+              "value": 6771
+            },
+            {
+              "period": "2017/2018",
+              "value": 7033
+            },
+            {
+              "period": "2018/2019",
+              "value": 6934
+            },
+            {
+              "period": "2019/2020",
+              "value": 7377
+            },
+            {
+              "period": "2020/2021",
+              "value": 8272
+            },
+            {
+              "period": "2021/2022",
+              "value": 8964
+            },
+            {
+              "period": "2022/2023",
+              "value": 9191
+            },
+            {
+              "period": "2023/2024",
+              "value": 10193
+            },
+            {
+              "period": "2024/2025",
+              "value": 10142
+            },
+            {
+              "period": "2025/2026",
+              "value": 9872
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "produttivita",
+      "title": "Produttività per ora lavorata",
+      "category": "Economia",
+      "unit": "indice 2015 = 100",
+      "decimals": 1,
+      "frequency": "Annuale",
+      "question": "Produciamo più valore per ogni ora di lavoro?",
+      "description": "Produttività reale del lavoro per ora lavorata, totale economia italiana. Indice con base 2015 uguale a 100.",
+      "caveat": "Misura aggregata influenzata dal ciclo economico, dalla composizione settoriale e da molte altre cause. Non permette di isolare il contributo dell’AI. La fonte segnala una discontinuità statistica nel 2010.",
+      "sources": [
+        {
+          "label": "Eurostat · nama_10_lp_ulc",
+          "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_lp_ulc?geo=IT&na_item=RLPR_HW&unit=I15&sinceTimePeriod=2010",
+          "snapshot": "/data/raw/productivity.json"
+        }
+      ],
+      "series": [
+        {
+          "name": "Italia",
+          "points": [
+            {
+              "period": "2010",
+              "value": 98.573,
+              "flag": "b"
+            },
+            {
+              "period": "2011",
+              "value": 99.285
+            },
+            {
+              "period": "2012",
+              "value": 98.68
+            },
+            {
+              "period": "2013",
+              "value": 99.678
+            },
+            {
+              "period": "2014",
+              "value": 99.769
+            },
+            {
+              "period": "2015",
+              "value": 100.0
+            },
+            {
+              "period": "2016",
+              "value": 99.799
+            },
+            {
+              "period": "2017",
+              "value": 100.402
+            },
+            {
+              "period": "2018",
+              "value": 100.411
+            },
+            {
+              "period": "2019",
+              "value": 100.946
+            },
+            {
+              "period": "2020",
+              "value": 104.418
+            },
+            {
+              "period": "2021",
+              "value": 103.447
+            },
+            {
+              "period": "2022",
+              "value": 104.072
+            },
+            {
+              "period": "2023",
+              "value": 101.932
+            },
+            {
+              "period": "2024",
+              "value": 100.855
+            },
+            {
+              "period": "2025",
+              "value": 100.374
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "title": "Attività degli sviluppatori su GitHub",
+      "category": "Software",
+      "unit": "push",
+      "decimals": 0,
+      "frequency": "Trimestrale",
+      "question": "Sta aumentando l’attività di sviluppo software?",
+      "description": "Numero di git push effettuati su GitHub da sviluppatori localizzati in Italia, per trimestre. Un push può contenere più commit.",
+      "caveat": "La localizzazione segue la metodologia di GitHub. Un aumento dei push non equivale a un aumento di qualità o produttività. L’attività della piattaforma non rappresenta tutto il software prodotto in Italia.",
+      "sources": [
+        {
+          "label": "GitHub · Innovation Graph",
+          "url": "https://innovationgraph.github.com/economies/it",
+          "snapshot": "/data/raw/github-pushes.csv"
+        }
+      ],
+      "series": [
+        {
+          "name": "Italia",
+          "points": [
+            {
+              "period": "2020-Q1",
+              "value": 902300
+            },
+            {
+              "period": "2020-Q2",
+              "value": 1118936
+            },
+            {
+              "period": "2020-Q3",
+              "value": 884805
+            },
+            {
+              "period": "2020-Q4",
+              "value": 1149175
+            },
+            {
+              "period": "2021-Q1",
+              "value": 1313376
+            },
+            {
+              "period": "2021-Q2",
+              "value": 1277577
+            },
+            {
+              "period": "2021-Q3",
+              "value": 1043822
+            },
+            {
+              "period": "2021-Q4",
+              "value": 1319396
+            },
+            {
+              "period": "2022-Q1",
+              "value": 1534130
+            },
+            {
+              "period": "2022-Q2",
+              "value": 1572949
+            },
+            {
+              "period": "2022-Q3",
+              "value": 1369276
+            },
+            {
+              "period": "2022-Q4",
+              "value": 1643515
+            },
+            {
+              "period": "2023-Q1",
+              "value": 1860071
+            },
+            {
+              "period": "2023-Q2",
+              "value": 1839109
+            },
+            {
+              "period": "2023-Q3",
+              "value": 1571271
+            },
+            {
+              "period": "2023-Q4",
+              "value": 1856951
+            },
+            {
+              "period": "2024-Q1",
+              "value": 2054347
+            },
+            {
+              "period": "2024-Q2",
+              "value": 2057890
+            },
+            {
+              "period": "2024-Q3",
+              "value": 1719834
+            },
+            {
+              "period": "2024-Q4",
+              "value": 2049724
+            },
+            {
+              "period": "2025-Q1",
+              "value": 2256229
+            },
+            {
+              "period": "2025-Q2",
+              "value": 2519134
+            },
+            {
+              "period": "2025-Q3",
+              "value": 2473244
+            },
+            {
+              "period": "2025-Q4",
+              "value": 2942236
+            },
+            {
+              "period": "2026-Q1",
+              "value": 4015057
+            },
+            {
+              "period": "2026-Q2",
+              "value": 4873531
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ricerca",
+      "title": "Articoli con affiliazioni italiane",
+      "category": "Ricerca",
+      "unit": "articoli",
+      "decimals": 0,
+      "frequency": "Annuale",
+      "question": "Come evolve il volume della ricerca italiana?",
+      "description": "Articoli indicizzati in OpenAlex con almeno un’affiliazione istituzionale italiana. Conteggio intero del lavoro, anche nelle collaborazioni internazionali.",
+      "caveat": "La copertura di OpenAlex e le attribuzioni delle affiliazioni cambiano nel tempo. Sono esclusi gli altri tipi di pubblicazione e l’anno solare in corso. Il numero di articoli non misura la qualità scientifica né l’uso dell’AI.",
+      "sources": [
+        {
+          "label": "OpenAlex · Works API",
+          "url": "https://api.openalex.org/works?filter=institutions.country_code:it,publication_year:2010-2025,type:article&group_by=publication_year&per_page=200",
+          "snapshot": "/data/raw/openalex.json"
+        }
+      ],
+      "series": [
+        {
+          "name": "Italia",
+          "points": [
+            {
+              "period": "2010",
+              "value": 63629
+            },
+            {
+              "period": "2011",
+              "value": 67522
+            },
+            {
+              "period": "2012",
+              "value": 72608
+            },
+            {
+              "period": "2013",
+              "value": 77840
+            },
+            {
+              "period": "2014",
+              "value": 81008
+            },
+            {
+              "period": "2015",
+              "value": 83558
+            },
+            {
+              "period": "2016",
+              "value": 87730
+            },
+            {
+              "period": "2017",
+              "value": 89673
+            },
+            {
+              "period": "2018",
+              "value": 92644
+            },
+            {
+              "period": "2019",
+              "value": 97977
+            },
+            {
+              "period": "2020",
+              "value": 117072
+            },
+            {
+              "period": "2021",
+              "value": 119741
+            },
+            {
+              "period": "2022",
+              "value": 113791
+            },
+            {
+              "period": "2023",
+              "value": 112566
+            },
+            {
+              "period": "2024",
+              "value": 117516
+            },
+            {
+              "period": "2025",
+              "value": 127937
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

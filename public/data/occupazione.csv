@@ -1,0 +1,17 @@
+serie,periodo,valore,unita,flag,fonte
+Italia,2010,397.7,mila persone,,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=IT&nace_r2=J62_J63&unit=THS_PER&na_item=EMP_DC&sinceTimePeriod=2010
+Italia,2011,401.0,mila persone,,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=IT&nace_r2=J62_J63&unit=THS_PER&na_item=EMP_DC&sinceTimePeriod=2010
+Italia,2012,405.0,mila persone,,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=IT&nace_r2=J62_J63&unit=THS_PER&na_item=EMP_DC&sinceTimePeriod=2010
+Italia,2013,408.7,mila persone,,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=IT&nace_r2=J62_J63&unit=THS_PER&na_item=EMP_DC&sinceTimePeriod=2010
+Italia,2014,409.9,mila persone,,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=IT&nace_r2=J62_J63&unit=THS_PER&na_item=EMP_DC&sinceTimePeriod=2010
+Italia,2015,418.1,mila persone,,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=IT&nace_r2=J62_J63&unit=THS_PER&na_item=EMP_DC&sinceTimePeriod=2010
+Italia,2016,425.9,mila persone,,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=IT&nace_r2=J62_J63&unit=THS_PER&na_item=EMP_DC&sinceTimePeriod=2010
+Italia,2017,435.4,mila persone,,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=IT&nace_r2=J62_J63&unit=THS_PER&na_item=EMP_DC&sinceTimePeriod=2010
+Italia,2018,446.5,mila persone,,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=IT&nace_r2=J62_J63&unit=THS_PER&na_item=EMP_DC&sinceTimePeriod=2010
+Italia,2019,455.2,mila persone,,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=IT&nace_r2=J62_J63&unit=THS_PER&na_item=EMP_DC&sinceTimePeriod=2010
+Italia,2020,464.7,mila persone,,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=IT&nace_r2=J62_J63&unit=THS_PER&na_item=EMP_DC&sinceTimePeriod=2010
+Italia,2021,472.9,mila persone,,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=IT&nace_r2=J62_J63&unit=THS_PER&na_item=EMP_DC&sinceTimePeriod=2010
+Italia,2022,483.8,mila persone,,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=IT&nace_r2=J62_J63&unit=THS_PER&na_item=EMP_DC&sinceTimePeriod=2010
+Italia,2023,510.1,mila persone,,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=IT&nace_r2=J62_J63&unit=THS_PER&na_item=EMP_DC&sinceTimePeriod=2010
+Italia,2024,521.8,mila persone,,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=IT&nace_r2=J62_J63&unit=THS_PER&na_item=EMP_DC&sinceTimePeriod=2010
+Italia,2025,522.0,mila persone,,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?geo=IT&nace_r2=J62_J63&unit=THS_PER&na_item=EMP_DC&sinceTimePeriod=2010

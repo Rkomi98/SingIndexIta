@@ -1,0 +1,17 @@
+serie,periodo,valore,unita,flag,fonte
+Italia,2010,98.573,indice 2015 = 100,b,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_lp_ulc?geo=IT&na_item=RLPR_HW&unit=I15&sinceTimePeriod=2010
+Italia,2011,99.285,indice 2015 = 100,,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_lp_ulc?geo=IT&na_item=RLPR_HW&unit=I15&sinceTimePeriod=2010
+Italia,2012,98.68,indice 2015 = 100,,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_lp_ulc?geo=IT&na_item=RLPR_HW&unit=I15&sinceTimePeriod=2010
+Italia,2013,99.678,indice 2015 = 100,,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_lp_ulc?geo=IT&na_item=RLPR_HW&unit=I15&sinceTimePeriod=2010
+Italia,2014,99.769,indice 2015 = 100,,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_lp_ulc?geo=IT&na_item=RLPR_HW&unit=I15&sinceTimePeriod=2010
+Italia,2015,100.0,indice 2015 = 100,,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_lp_ulc?geo=IT&na_item=RLPR_HW&unit=I15&sinceTimePeriod=2010
+Italia,2016,99.799,indice 2015 = 100,,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_lp_ulc?geo=IT&na_item=RLPR_HW&unit=I15&sinceTimePeriod=2010
+Italia,2017,100.402,indice 2015 = 100,,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_lp_ulc?geo=IT&na_item=RLPR_HW&unit=I15&sinceTimePeriod=2010
+Italia,2018,100.411,indice 2015 = 100,,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_lp_ulc?geo=IT&na_item=RLPR_HW&unit=I15&sinceTimePeriod=2010
+Italia,2019,100.946,indice 2015 = 100,,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_lp_ulc?geo=IT&na_item=RLPR_HW&unit=I15&sinceTimePeriod=2010
+Italia,2020,104.418,indice 2015 = 100,,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_lp_ulc?geo=IT&na_item=RLPR_HW&unit=I15&sinceTimePeriod=2010
+Italia,2021,103.447,indice 2015 = 100,,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_lp_ulc?geo=IT&na_item=RLPR_HW&unit=I15&sinceTimePeriod=2010
+Italia,2022,104.072,indice 2015 = 100,,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_lp_ulc?geo=IT&na_item=RLPR_HW&unit=I15&sinceTimePeriod=2010
+Italia,2023,101.932,indice 2015 = 100,,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_lp_ulc?geo=IT&na_item=RLPR_HW&unit=I15&sinceTimePeriod=2010
+Italia,2024,100.855,indice 2015 = 100,,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_lp_ulc?geo=IT&na_item=RLPR_HW&unit=I15&sinceTimePeriod=2010
+Italia,2025,100.374,indice 2015 = 100,,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_lp_ulc?geo=IT&na_item=RLPR_HW&unit=I15&sinceTimePeriod=2010

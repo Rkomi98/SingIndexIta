@@ -1,0 +1,34 @@
+{
+  "market": {
+    "sources": [
+      {"label":"Politecnico di Milano · Mercato 2019", "url":"https://www.osservatori.net/comunicato/artificial-intelligence/mercato-artificial-intelligence-italia/"},
+      {"label":"Politecnico di Milano · Mercato 2021", "url":"https://www.osservatori.net/comunicato/artificial-intelligence/artificial-intelligence-italia-mercato-progetti-2020/"},
+      {"label":"Politecnico di Milano · Mercato 2022", "url":"https://www.osservatori.net/comunicato/artificial-intelligence/intelligenza-artificiale-crescita-chatgpt/"},
+      {"label":"Politecnico di Milano · Mercato 2023", "url":"https://blog.osservatori.net/hubfs/comunicatia5/Report%202024/Report%20Artificial%20Intelligence%202024.pdf"},
+      {"label":"Politecnico di Milano · Mercato 2024", "url":"https://www.osservatori.net/comunicato/artificial-intelligence/intelligenza-artificiale-italia-2024/"},
+      {"label":"Politecnico di Milano · Mercato 2025", "url":"https://www.osservatori.net/comunicato/artificial-intelligence/intelligenza-artificiale-italia/"}
+    ],
+    "points": [
+      {"period":"2019","value":200,"source":0},
+      {"period":"2021","value":380,"source":1},
+      {"period":"2022","value":500,"source":2},
+      {"period":"2023","value":760,"source":3},
+      {"period":"2024","value":1200,"source":4},
+      {"period":"2025","value":1800,"source":5}
+    ]
+  },
+  "demand": {
+    "sources": [
+      {"label":"Excelsior · Gennaio 2023, p. 4", "url":"https://excelsior.unioncamere.net/sites/default/files/comunicati/03012023_com-Excelsior_gennaio2023.pdf#page=4"},
+      {"label":"Excelsior · Gennaio 2024, p. 4", "url":"https://excelsior.unioncamere.net/sites/default/files/documenti/050124_comunicato%20Excelsior_gen24.pdf#page=4"},
+      {"label":"Excelsior · Gennaio 2025, p. 5", "url":"https://excelsior.unioncamere.net/sites/default/files/comunicati/10012025_com_Excelsior_gen25.pdf#page=5"},
+      {"label":"Excelsior · Gennaio 2026, p. 6", "url":"https://excelsior.unioncamere.net/sites/default/files/comunicati/09012026_Excelsior_gennaio.pdf#page=6"}
+    ],
+    "points": [
+      {"period":"2023-01","value":10940,"source":0},
+      {"period":"2024-01","value":10710,"source":1,"flag":"break"},
+      {"period":"2025-01","value":8240,"source":2},
+      {"period":"2026-01","value":7460,"source":3}
+    ]
+  }
+}

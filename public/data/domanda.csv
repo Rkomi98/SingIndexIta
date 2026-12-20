@@ -1,0 +1,5 @@
+serie,periodo,valore,unita,flag,fonte
+Italia,2023-01,10940,entrate,,https://excelsior.unioncamere.net/sites/default/files/comunicati/03012023_com-Excelsior_gennaio2023.pdf#page=4
+Italia,2024-01,10710,entrate,break,https://excelsior.unioncamere.net/sites/default/files/documenti/050124_comunicato%20Excelsior_gen24.pdf#page=4
+Italia,2025-01,8240,entrate,,https://excelsior.unioncamere.net/sites/default/files/comunicati/10012025_com_Excelsior_gen25.pdf#page=5
+Italia,2026-01,7460,entrate,,https://excelsior.unioncamere.net/sites/default/files/comunicati/09012026_Excelsior_gennaio.pdf#page=6

@@ -1,0 +1,20 @@
+{
+  "name": "singularity-index-italia",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "playwright test",
+    "data:build": "python3 scripts/build_data.py",
+    "data:refresh": "python3 scripts/build_data.py --refresh",
+    "data:check": "python3 scripts/check_data.py"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3",
+    "vite": "^7.3.0",
+    "@playwright/test": "^1.57.0"
+  }
+}
